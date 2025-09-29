@@ -1,4 +1,11 @@
 import { createApp } from 'vue'
+import './style.css'
 import App from './App.vue'
 
-createApp(App).mount('#app')
+import { create } from 'naive-ui'
+
+const app = createApp(App)
+
+app.use(create)
+
+app.mount('#app')
